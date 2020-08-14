@@ -20,7 +20,19 @@ The goal of this project is to study both languages and writing systems.
 
 sample text
 [lojban] pa bangu noroi banzu
-[IPA] 
+[IPA] pa ban.gu no.ɾoj ban.zu
+[esperanto] unu lingvo neniam sufiĉas
+[toki pona] toki wan li pona lili
+[english] one language is never enough
+[portuguese] uma língua nunca é suficiente
+[guarani] peteî ñe'ê ndohupytypái
+[hindi] एक भाषा कभी भी काफ़ी नहीं होती (ek bhāshā kabhī bhī kāphī nahī hotī)
+[japanese] 言語は一つだけでは足りない (gengo hitotsu dake de wa tarinai)
+[korean] 언어 하나론 부족해 (eoneo hanaron bujokhae)
+[nahuatl] cēntlahtōlli aocmō moāhcic
+[greek] µία γλώσσα δεν είναι ποτέ αρκετή (mía glóssa then íne poté arketí)
+[tibetan] སྐད་རིགས་གཅིག་གིས་གདེང་ཐབས་མི་འདུག (kay-rik chik-ki deng thab min-du)
+[arabic] (lugha wāhidah lā takfī) لُغَةٌ وَاحِدَةٌ لا تَكْفي
 							
 Non-sibilant fricative					θ̼	ð̼	θ		θ̠	ð̠	ɹ̠̊˔	ɹ̠˔		ɻ˔										
 Approximant			ʋ̥	ʋ					ɹ̥	ɹ			ɻ̊	ɻ	j̊	j	ɰ̊	ɰ						ʔ̞
