@@ -11,9 +11,14 @@ The goal of this project is to study both languages and writing systems.
 |   voiced plosive   | b   |     |     | d   |     | ɖ   | ɟ   | g   | ɢ   |     |     |
 | unvoiced sibilant  |     |     |     | s   | ʃ   | ʂ   | ɕ   |     |     |     |     |
 |   voiced sibilant  |     |     |     | z   | ʒ   | ʐ   | ʑ   |     |     |     |     |
+| unvoiced aff sib   |     |     |     | ts  | t̠ʃ  | ʈʂ  | tɕ  |     |     |     |     |
+|   voiced aff sib   |     |     |     | dz  | d̠ʒ  | ɖʐ  | dʑ  |     |     |     |     |
 | unvoiced fricative | ɸ   | f   | θ   |     |     |     | ç   | x   | χ   | ħ   | h   |
 |   voiced fricative | β   | v   | ð   |     |     |     | ʝ   | ɣ   | ʁ   | ʕ   | ɦ   |
+| unvoiced affricative|    |     |     |     |     |     | cç  | kx  | qχ  |     | ʔh  |
+|   voiced affricative|    |     |     |     |     |     | ɟʝ  | ɡɣ  |     | ʡʢ  |     |
 |   approximant      |     | ʋ   |     | ɹ   |     | ɻ   | j   | ɰ   |     |     |     |
+|  labialized apprx  |     |     |     |     |     |     | ɥ   | w   |     |     |     |
 |   tap or flap      |     | ⱱ   |     | ɾ   |     | ɽ   |     |     |     |     |     |
 |   trill            |     | ʙ   |     | r   |     |     |     |     | ʀ   |     |     |
 |lateral approximant |     |     |     | l   |     | ɭ   | ʎ   | ʟ   |     |     |     |
@@ -42,7 +47,7 @@ The goal of this project is to study both languages and writing systems.
 | english    | one language is never enough     | | |
 | portuguese | uma língua nunca é suficiente    | | |
 | guarani    | peteî ñe'ê ndohupytypái          | | |
-| tupinamba  | peteĩ nhe'eng nda hupytypá i          | | |
+| tupinamba  | peteĩ nhe'eng nd o hupyty-pá i          | | |
 | hindi      | एक भाषा कभी भी काफ़ी नहीं होती         | ek bhāshā kabhī bhī kāphī nahī hotī | |
 | japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | |
 | korean     | 언어 하나론 부족해                   | eoneo hanaron bujokhae | |
