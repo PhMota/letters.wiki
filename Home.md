@@ -19,6 +19,20 @@ The goal of this project is to study both languages and writing systems.
 |lateral approximant |     |     |     | l   |     | ɭ   | ʎ   | ʟ   |     |     |     |
 |voiced lateral fric |     |     |     | ɬ   |     |     |     |     |     |     |     |
 | unvoiced ltrl fric |     |     |     | ɮ   |     |     |     |     |     |     |     |
+| click              | ʘ   |     |ǀ    | ǁ   | ǃ   |     | ǂ   |     |     |     |     |
+| unround close vwls |     |     |     |     |     |     | i   | ɨ   | ɯ   |     |     |
+| round close vwls   |     |     |     |     |     |     | y   | ʉ   | u   |     |     |
+| round nearclose    |     |     |     |     |     |     | ɪ   | ʏ   | ʊ   |     |     |
+| unround close-mid  |     |     |     |     |     |     | e   | ɘ   | ɤ   |     |     |
+|   round close-mid  |     |     |     |     |     |     | ø   | ɵ   | o   |     |     |
+|   round mid        |     |     |     |     |     |     | ø̞   | ə   | o̞   |     |     |
+| unround open-mid   |     |     |     |     |     |     | ɛ   | ɜ   | ʌ   |     |     |
+|   round open-mid   |     |     |     |     |     |     | œ   | ɞ   | ɔ   |     |     |
+| unround near-open  |     |     |     |     |     |     | æ   | ɐ   |     |     |     |
+| unround open       |     |     |     |     |     |     | a   | ä   | ɑ   |     |     |
+|   round open       |     |     |     |     |     |     | ɶ   |     | ɒ   |     |     |
+|                    |blabl|lbdtl|dentl|alvlr|pstlv|rtflx|paltl|velar|uvulr|phrng|glttl|
+
 
 | language   | sentence                         | transliteration  | phonetic |
 |--          |--                                |--                |-- |
@@ -28,6 +42,7 @@ The goal of this project is to study both languages and writing systems.
 | english    | one language is never enough     | | |
 | portuguese | uma língua nunca é suficiente    | | |
 | guarani    | peteî ñe'ê ndohupytypái          | | |
+| tupinamba  | peteĩ nhe'eng nda hupytypá i          | | |
 | hindi      | एक भाषा कभी भी काफ़ी नहीं होती         | ek bhāshā kabhī bhī kāphī nahī hotī | |
 | japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | |
 | korean     | 언어 하나론 부족해                   | eoneo hanaron bujokhae | |
