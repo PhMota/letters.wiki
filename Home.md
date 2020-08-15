@@ -42,7 +42,7 @@ The goal of this project is to study both languages and writing systems.
 | language   | sentence                         | transliteration  | phonetic |
 |--          |--                                |--                |-- |
 | lojban     | pa bangu noroi banzu             |                  | pa ban.gu no.ɾoj ban.zu |
-| esperanto  | unu lingvo neniam sufiĉas        | | |
+| esperanto  | unu lingvo neniam sufiĉas        | | u.nu lin.gvo ne.njam su.fi.tʃas |
 | toki pona  | toki wan li pona lili            | | |
 | english    | one language is never enough     | | |
 | portuguese | uma língua nunca é suficiente    | | |
