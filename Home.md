@@ -65,32 +65,32 @@ The goal of this project is to study both languages and writing systems.
 
 |                    |blabl|lbdtl|dentl|alvlr|pstlv|rtflx|paltl|velar|uvulr|phrng|glttl|
 |--:                 |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |
-|   nasal            | m   | ɱ   |     | n   |     | ɳ   | ɲ   | ŋ   | ɴ   |     |     |
-| unvoiced plosive   | p   |     |     | t   |     | ʈ   | c   | k   | q   | ʡ   | ʔ   |
-|   voiced plosive   | б (b)   |     |     | d   |     | ɖ   | ѓ (ɟ)   | г, ґ (g)   | ɢ   |     |     |
+|   nasal            | м (m)| ɱ   |     | н (n)|     | ɳ   | њ (ɲ)| ӈ, ҥ (ŋ)   | ɴ   |     |     |
+| unvoiced plosive   | p   |     |     | t   |     | ʈ   | c   | к (k)  | қ, ӄ (q)  | ʡ   | ʔ   |
+|   voiced plosive   | б (b)   |     |     | д (d)   |     | ɖ   | ѓ (ɟ)   | г, ґ (g)   | ɢ   |     |     |
 | unvoiced sibilant  |     |     |     | s   | ʃ   | ʂ   | ɕ   |     |     |     |     |
-|   voiced sibilant  |     |     |     | z   | ʒ   | ʐ   | ʑ   |     |     |     |     |
-| unvoiced aff sib   |     |     |     | ts  | t̠ʃ  | ʈʂ  | tɕ  |     |     |     |     |
-|   voiced aff sib   |     |     |     | dz  | d̠ʒ  | ɖʐ  | dʑ  |     |     |     |     |
+|   voiced sibilant  |     |     |     | з (z)   | ж, з (ʒ)   | ж (ʐ)   | з́ (ʑ)   |     |     |     |     |
+| unvoiced aff sib   |     |     |     | ts  | t̠ʃ  | ҽ (ʈʂ)  | tɕ  |     |     |     |     |
+|   voiced aff sib   |     |     |     | ӡ, ѕ (dz)  | ӂ, ӝ (d̠ʒ)  | ɖʐ  | ђ, ӟ (dʑ)  |     |     |     |     |
 | unvoiced fricative | ɸ   | f   | θ   |     |     |     | ç   | x   | χ   | ħ   | h   |
-|   voiced fricative | б,в (β)  | в (v) | ð   |     |     |     | ʝ   | г (ɣ)   | ʁ   | ʕ   | ɦ   |
+|   voiced fricative | б,в (β)  | в (v) | д (ð)   |     |     |     | ʝ   | г, ӷ, ҕ (ɣ)   | ғ, ӷ (ʁ)   | ʕ   | ɦ   |
 | unvoiced affricative|    |     |     |     |     |     | cç  | kx  | qχ  |     | ʔh  |
 |   voiced affricative|    |     |     |     |     |     | ɟʝ  | ɡɣ  |     | ʡʢ  |     |
-|   approximant      |     | ʋ   |     | ɹ   |     | ɻ   | j   | ɰ   |     |     |     |
+|   approximant      |     | ʋ   |     | ɹ   |     | ɻ   | й (j)   | ɰ   |     |     |     |
 |  labialized apprx  |     |     |     |     |     |     | ɥ   | w   |     |     |     |
 |   tap or flap      |     | ⱱ   |     | ɾ   |     | ɽ   |     |     |     |     |     |
 |   trill            |     | ʙ   |     | r   |     |     |     |     | ʀ   |     |     |
-|lateral approximant |     |     |     | l   |     | ɭ   | ʎ   | ʟ   |     |     |     |
+|lateral approximant |     |     |     | л (l)|     | ɭ   | љ (ʎ)| ʟ   |     |     |     |
 |voiced lateral fric |     |     |     | ɬ   |     |     |     |     |     |     |     |
 | unvoiced ltrl fric |     |     |     | ɮ   |     |     |     |     |     |     |     |
 | click              | ʘ   |     |ǀ    | ǁ   | ǃ   |     | ǂ   |     |     |     |     |
 | unround close vwls |     |     |     |     |     |     | i   | ɨ   | ɯ   |     |     |
 | round close vwls   |     |     |     |     |     |     | y   | ʉ   | u   |     |     |
 | round nearclose    |     |     |     |     |     |     | ɪ   | ʏ   | ʊ   |     |     |
-| unround close-mid  |     |     |     |     |     |     | e   | ɘ   | ә(ɤ)   |     |     |
+| unround close-mid  |     |     |     |     |     |     | е (e)   | ɘ   | ә(ɤ)   |     |     |
 |   round close-mid  |     |     |     |     |     |     | ø   | ɵ   | o   |     |     |
 |   round mid        |     |     |     |     |     |     | ø̞   | ӑ (ə)   | o̞   |     |     |
-| unround open-mid   |     |     |     |     |     |     | ɛ   | ɜ   | ә (ʌ)   |     |     |
+| unround open-mid   |     |     |     |     |     |     | е (ɛ)   | ɜ   | ә (ʌ)   |     |     |
 |   round open-mid   |     |     |     |     |     |     | œ   | ɞ   | ɔ   |     |     |
 | unround near-open  |     |     |     |     |     |     | а, ӓ (æ)   | ӓ (ɐ)   |     |     |     |
 | unround open       |     |     |     |     |     |     | а (a) | ä   | а (ɑ) |     |     |
