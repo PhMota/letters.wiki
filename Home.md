@@ -39,17 +39,17 @@ The goal of this project is to study both languages and writing systems.
 |                    |blabl|lbdtl|dentl|alvlr|pstlv|rtflx|paltl|velar|uvulr|phrng|glttl|
 
 
-| language   | sentence                         | transliteration  | phonetic |
-|--          |--                                |--                |-- |
-| lojban     | pa bangu noroi banzu             |                  | pa ban.gu no.ɾoj ban.zu |
-| esperanto  | unu lingvo neniam sufiĉas        | | u.nu lin.gvo ne.njam su.fi.tʃas |
+| language   | sentence                         | transliteration  | phonetic | lojban |
+|--          |--                                |--                |-- |-- |
+| lojban     | pa bangu noroi banzu             |                  | pa ban.gu no.ɾoj ban.zu | |
+| esperanto  | unu lingvo neniam sufiĉas        | | u.nu lin.gvo ne.njam su.fi.tʃas | pa bangu noroi banzu |
 | toki pona  | toki wan li pona lili            | | |
-| english    | one language is never enough     | | |
-| portuguese | uma língua nunca é suficiente    | | |
-| guarani    | peteî ñe'ê ndohupytypái          | | |
-| tupinamba  | peteĩ nhe'eng nd o hupyty-pá i          | | |
+| english    | one language is never enough     | | | pa bangu noroi banzu |
+| portuguese | uma língua nunca é suficiente    | | | pa bangu noroi banzu |
+| guarani    | peteî ñe'ê ndohupytypái          | | pɛ.tej ɲɛ.ʔe ndo.xu.pɨ.tɨ.paj | pa bangu zo'u na da kakne roda ku
+| tupinamba  | peteĩ nhe'eng nd o hupyty-pá i          | | pɛ.te.ĩ ɲɛ.ʔẽŋ ndo.xu.pɨ.tɨ.paj | pa bangu zo'u na da kakne roda ku
 | hindi      | एक भाषा कभी भी काफ़ी नहीं होती         | ek bhāshā kabhī bhī kāphī nahī hotī | |
-| japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | |
+| japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | lo bangu (single) (alone) na banzu ku |
 | korean     | 언어 하나론 부족해                   | eoneo hanaron bujokhae | |
 | nahuatl    | cēntlahtōlli aocmō moāhcic       | |
 | greek      | µία γλώσσα δεν είναι ποτέ αρκετή | mía glóssa then íne poté arketí | |
@@ -58,7 +58,7 @@ The goal of this project is to study both languages and writing systems.
 | cherokee   | ᏌᏊ ᎦᏬᏂᏍᏗ ᎥᏝ ᏰᎵᏊ              | saquu gawonisdi vtla yeliquu |
 | javanese   | ꦱꦏ꧀ꦧꦱꦏꦸꦮꦶꦲꦺꦴꦫꦕꦸꦏꦸꦥ꧀               | sak bọsọ kuwi ora cukup |
 | russian    | одного языка никогда не бывает   |
-| yoruba     | èdè kan ko to ri rara            | |
+| yoruba     | èdè kan kò tó rí rárá            | | (language) (single) (not) (enough) (not) (ever) |
 
 
 ## Cyrillic
