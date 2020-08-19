@@ -49,51 +49,51 @@ The goal of this project is to study both languages and writing systems.
 | guarani    | peteî ñe'ê ndohupytypái          | | pɛ.tej ɲɛ.ʔe ndo.xu.pɨ.tɨ.paj | pa bangu zo'u na da kakne roda ku
 | tupinamba  | peteĩ nhe'eng nd o hupyty-pá i          | | pɛ.te.ĩ ɲɛ.ʔẽŋ ndo.xu.pɨ.tɨ.paj | pa bangu zo'u na da kakne roda ku
 | hindi      | एक भाषा कभी भी काफ़ी नहीं होती         | ek bhāshā kabhī bhī kāphī nahī hotī | |
-| japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | lo bangu (single) (alone) na banzu ku |
+| japanese   | 言語は一つだけでは足りない           | gengo hitotsu dake de wa tarinai | le bangu co selte'i cu pavysei na banzu ku |
 | korean     | 언어 하나론 부족해                   | eoneo hanaron bujokhae | |
-| nahuatl    | cēntlahtōlli aocmō moāhcic       | |
+| nahuatl    | cēntlahtōlli aocmō moāhcic       | | | (language-single) (no longer) na banzu ku
 | greek      | µία γλώσσα δεν είναι ποτέ αρκετή | mía glóssa then íne poté arketí | |
 | tibetan    | སྐད་རིགས་གཅིག་གིས་གདེང་ཐབས་མི་འདུག         | kay-rik chik-ki deng thab min-du ||
 | arabic     | لُغَةٌ وَاحِدَةٌ لا تَكْفي                    | lugha wāhidah lā takfī ||
 | cherokee   | ᏌᏊ ᎦᏬᏂᏍᏗ ᎥᏝ ᏰᎵᏊ              | saquu gawonisdi vtla yeliquu |
 | javanese   | ꦱꦏ꧀ꦧꦱꦏꦸꦮꦶꦲꦺꦴꦫꦕꦸꦏꦸꦥ꧀               | sak bọsọ kuwi ora cukup |
 | russian    | одного языка никогда не бывает   |
-| yoruba     | èdè kan kò tó rí rárá            | | (language) (single) (not) (enough) (not) (ever) |
+| yoruba     | èdè kan kò tó rí rárá            | | | le bangu co selte'i na banzu no roi |
 
 
 ## Cyrillic
 
-|                    |blabl|lbdtl|dentl|alvlr|pstlv|rtflx|paltl|velar|uvulr|phrng|glttl|
-|--:                 |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |:--: |
-|   nasal            | м (m)| ɱ   |     | н (n)|     | ɳ   | њ (ɲ)| ӈ, ҥ (ŋ)   | ɴ   |     |     |
-| unvoiced plosive   | p   |     |     | t   |     | ʈ   | c   | к (k)  | қ, ӄ (q)  | ʡ   | ʔ   |
-|   voiced plosive   | б (b)   |     |     | д (d)   |     | ɖ   | ѓ (ɟ)   | г, ґ (g)   | ɢ   |     |     |
-| unvoiced sibilant  |     |     |     | s   | ʃ   | ʂ   | ɕ   |     |     |     |     |
-|   voiced sibilant  |     |     |     | з (z)   | ж, з (ʒ)   | ж (ʐ)   | з́ (ʑ)   |     |     |     |     |
-| unvoiced aff sib   |     |     |     | ts  | t̠ʃ  | ҽ (ʈʂ)  | tɕ  |     |     |     |     |
-|   voiced aff sib   |     |     |     | ӡ, ѕ (dz)  | ӂ, ӝ (d̠ʒ)  | ɖʐ  | ђ, ӟ (dʑ)  |     |     |     |     |
-| unvoiced fricative | ɸ   | f   | θ   |     |     |     | ç   | x   | χ   | ħ   | h   |
-|   voiced fricative | б,в (β)  | в (v) | д (ð)   |     |     |     | ʝ   | г, ӷ, ҕ (ɣ)   | ғ, ӷ (ʁ)   | ʕ   | ɦ   |
-| unvoiced affricative|    |     |     |     |     |     | cç  | kx  | qχ  |     | ʔh  |
-|   voiced affricative|    |     |     |     |     |     | ɟʝ  | ɡɣ  |     | ʡʢ  |     |
-|   approximant      |     | ʋ   |     | ɹ   |     | ɻ   | й (j)   | ɰ   |     |     |     |
-|  labialized apprx  |     |     |     |     |     |     | ɥ   | w   |     |     |     |
-|   tap or flap      |     | ⱱ   |     | ɾ   |     | ɽ   |     |     |     |     |     |
-|   trill            |     | ʙ   |     | r   |     |     |     |     | ʀ   |     |     |
+|                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
+|--:                 |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |
+|   nasal            | м (m)| - (ɱ)|      | н (n)|      | - (ɳ)| њ (ɲ)| ӈ, ҥ (ŋ)| - (ɴ)|     |     |
+| unvoiced plosive   | п (p)|      |      | т (t)|      | - (ʈ)| - (c)| к (k)| қ, ӄ (q)  | - (ʡ)| - (ʔ)|
+|   voiced plosive   | б (b)|      |      | д (d)|      | - (ɖ)| ѓ (ɟ)| г, ґ (g)| - (ɢ)|     |     |
+| unvoiced sibilant  |      |     |       | с (s)| с,ш (ʃ)| ш (ʂ)| с́,щ (ɕ)|       |     |     |     |
+|   voiced sibilant  |      |     |       | з (z)| ж, з (ʒ)    | ж (ʐ)| з́ (ʑ)|     |     |     |     |
+| unvoiced aff sib   |      |     |       | ц (ts)| ч (tʃ)| ҽ,ч (ʈʂ)| ћ,ч (tɕ)|      |     |     |     |
+|   voiced aff sib   |      |     |       | ӡ, ѕ (dz)| ӂ,ӝ,ҷ,џ (dʒ)| џ (ɖʐ)| ђ, ӟ (dʑ)|     |     |     |     |
+| unvoiced fricative | ɸ    | ф (f)| ҫ	(θ)|     |     |     | ç   | х (x)| х (χ)| ħ   | х (h)|
+|   voiced fricative | б,в (β)| в (v)| д (ð)|     |     |     | ʝ   | г, ӷ, ҕ (ɣ)| ғ, ӷ (ʁ)| ʕ   | ɦ   |
+| unvoiced affricative|    |     |     |     |     |     | cç   | kx  | qχ  |     | ʔh  |
+|   voiced affricative|    |     |     |     |     |     | ɟʝ   | ɡɣ  |     | ʡʢ  |     |
+|   approximant      |     | ʋ   |     | ɹ   |     | ɻ   | й (j)| ɰ   |     |     |     |
+|  labialized apprx  |     |     |     |     |     |     | ɥ    | у (w)|     |     |     |
+|   tap or flap      |     | ⱱ   |     | р (ɾ)|     | ɽ   |      |     |     |     |     |
+|   trill            |     | ʙ   |     | р (r)|     |     |      |     | ʀ   |     |     |
 |lateral approximant |     |     |     | л (l)|     | ɭ   | љ (ʎ)| ʟ   |     |     |     |
-|voiced lateral fric |     |     |     | ɬ   |     |     |     |     |     |     |     |
-| unvoiced ltrl fric |     |     |     | ɮ   |     |     |     |     |     |     |     |
-| click              | ʘ   |     |ǀ    | ǁ   | ǃ   |     | ǂ   |     |     |     |     |
-| unround close vwls |     |     |     |     |     |     | i   | ɨ   | ɯ   |     |     |
-| round close vwls   |     |     |     |     |     |     | y   | ʉ   | u   |     |     |
-| round nearclose    |     |     |     |     |     |     | ɪ   | ʏ   | ʊ   |     |     |
-| unround close-mid  |     |     |     |     |     |     | е (e)   | ɘ   | ә(ɤ)   |     |     |
-|   round close-mid  |     |     |     |     |     |     | ø   | ɵ   | o   |     |     |
-|   round mid        |     |     |     |     |     |     | ø̞   | ӑ (ə)   | o̞   |     |     |
-| unround open-mid   |     |     |     |     |     |     | е (ɛ)   | ɜ   | ә (ʌ)   |     |     |
-|   round open-mid   |     |     |     |     |     |     | œ   | ɞ   | ɔ   |     |     |
-| unround near-open  |     |     |     |     |     |     | а, ӓ (æ)   | ӓ (ɐ)   |     |     |     |
-| unround open       |     |     |     |     |     |     | а (a) | ä   | а (ɑ) |     |     |
+|voiced lateral fric |     |     |     | ɬ   |     |     |      |     |     |     |     |
+| unvoiced ltrl fric |     |     |     | ɮ   |     |     |      |     |     |     |     |
+| click              | ʘ   |     |ǀ    | ǁ   | ǃ   |     | ǂ    |     |     |     |     |
+| unround close vwls |     |     |     |     |     |     | i    | ы (ɨ)| ɯ   |     |     |
+| round close vwls   |     |     |     |     |     |     | y    | ʉ   | у (u)|     |     |
+| round nearclose    |     |     |     |     |     |     | ɪ    | ʏ   | ʊ   |     |     |
+| unround close-mid  |     |     |     |     |     |     | е,э (e)| ɘ   | ә(ɤ)|     |     |
+|   round close-mid  |     |     |     |     |     |     | ӧ (ø)| ӫ (ɵ) | о (o)|     |     |
+|   round mid        |     |     |     |     |     |     | ø̞    | ӑ (ə)   | o̞   |     |     |
+| unround open-mid   |     |     |     |     |     |     | е,э (ɛ)| ɜ   | ә (ʌ)|     |     |
+|   round open-mid   |     |     |     |     |     |     | œ    | ɞ   | о (ɔ)|     |     |
+| unround near-open  |     |     |     |     |     |     | а, ӓ (æ)| ӓ (ɐ)|     |     |     |
+| unround open       |     |     |     |     |     |     | а (a)| ä   | а (ɑ)|     |     |
 |   round open       |     |     |     |     |     |     | ɶ   |     | ɒ   |     |     |
-|                    |blabl|lbdtl|dentl|alvlr|pstlv|rtflx|paltl|velar|uvulr|phrng|glttl|
+|                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
 
