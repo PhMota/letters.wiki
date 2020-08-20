@@ -1,55 +1,44 @@
-  Pe. A. | LEMOS         BARBOSA
-      PEQUENO
-VOCABULÁRIO
-TUPI-PORTUGUÊS
-       Com   QUATRO APÊNDICES:
-            Perfil da Língua Tupi
-            Palavras compostas e derivadas
-            Metaplasmos
-            Síntese Bebliográfica
-       LIVRARIA      SÃO JOSÉ
-          RUA SÃO JOSÉ, 38
-         RIO DE JANEIRO
-                  1951
-                                                                                                                                 PMN TT
-                                                                                                                                ps       e  j ef   '
-   Biblioteca   Digital  Curt   Nimuendajú
-   http://www.etnolinguistica.org
-        Do  mesmo    Autor
-              CURSO     DE    TUPI    ANTIGO       -—- Gramática
-                           e Textos     (no prelo)
-                                                                                    De há tempo venho recebendo convites e insinuações
-                                                                             para publicar um vocabulário tupi de feitio popular, que pro-
-        PEQUENO        VOCABULÁRIO          PORTUGUES        —   TUPI        porcione ao leitor, de cultura não especializada, informações
-                                  (no  prelo)                                seguras sôbre aquela língua indígena, falada outrora em
-                                                                             grande extensão do território nacional e que tanto contribuiu
-                                                                             para o vocabulário e para a toponímia brasileiras.
-                                                                                    Não que tenha crescido o interêsse científico pelo estudo
-                                                                             do tupi; O que há, sim, é um bom número de curiosos e
-                                                                             amadores, que buscam no tupi um nome para o seu filho,
-                                                                             para o seu sítio, para o seu edifício ou... para os seus
-                                                                             animais! Também municípios, que surgem de tempos a tem-
-                                                                             pos, batizam-se em tupi. Neste sentido tenho consultas dos
-                                                                             estados e até dos países platinos.
-                                                                                    Ora, não há um só vocabulário tupi, dos até aqui publi-
-                                                                             cados, que possa servir a essa finalidade. O Vocabulário na
-                                                                             Lingua Brasílica, quinhentista, importantíssimo, é apenas
-                                                                             português-tupi, não se sabendo até hoje se existe ou existiu
-                                                                             o seu irmão tupi-português. O Dicionário da Lingua Tupi,
-                                                                             de Gonçalves Dias, mistura vozes de várias procedências e
-                                                                              épocas, e está inçado de erros. Dos mesmos males sofre o
-                                                                             reverso do Dicionário      Português-Brasiliano,      que   além    do
-                                                                             mais não obedece a plano algum: os verbos, p. ex., ora figu-
-                                                                             ram com prefixos pessoais ora sem êles, donde grande con-
-                                                                             fusão na disposição alfabética.
-                                                                                    Resultado da falta de material autêntico tupi, os interes-
-                                                                             sados recorrem a dicionários dos dialetos guarani ou nheen-
-                                                                              gatu,   escritos quase todos  por  diletantes ou entusiastas      sem
-                                                                              nenhum preparo lingiúístico.    Eis a razão por que vemos pelo
-Este livro é propriedade         literária da Livraria São        José Ltda.  Brasil a fora nomes «tupis» de cidades, edifícios, navios, etc.
-                                                                              que os mais argutos estudiosos não sabem         explicar,
-                                                                                                       M80'7705
- 10                         LEMOS   BARBOSA
+## Pe. A. LEMOS BARBOSA
+
+# PEQUENO VOCABULÁRIO TUPI-PORTUGUÊS
+Com quatro apêndices:
+Perfil da Língua Tupi
+Palavras compostas e derivadas
+Metaplasmos
+Síntese Bebliográfica
+
+LIVRARIA SÃO JOSÉ
+RUA SÃO JOSÉ, 38
+RIO DE JANEIRO
+1951
+
+***
+
+Biblioteca   Digital  Curt   Nimuendajú
+http://www.etnolinguistica.org
+
+Do  mesmo Autor
+
+CURSO DE TUPI ANTIGO ─ Gramática e Textos (no prelo)
+
+PEQUENO VOCABULÁRIO PORTUGUES — TUPI (no  prelo)
+
+Este livro é propriedade literária da Livraria São José Ltda.
+
+***
+
+
+De há tempo venho recebendo convites e insinuações para publicar um vocabulário tupi de feitio popular, que proporcione ao leitor, de cultura não especializada, informações seguras sôbre aquela língua indígena, falada outrora em grande extensão do território nacional e que tanto contribuiu para o vocabulário e para a toponímia brasileiras.
+
+Não que tenha crescido o interêsse científico pelo estudo do tupi; O que há, sim, é um bom número de curiosos e amadores, que buscam no tupi um nome para o seu filho, para o seu sítio, para o seu edifício ou... para os seus animais! Também municípios, que surgem de tempos a tempos, batizam-se em tupi. Neste sentido tenho consultas dos estados e até dos países platinos.
+                                                                                    Ora, não há um só vocabulário tupi, dos até aqui publicados, que possa servir a essa finalidade. O Vocabulário na Lingua Brasílica, quinhentista, importantíssimo, é apenas português-tupi, não se sabendo até hoje se existe ou existiu o seu irmão tupi-português. O Dicionário da Lingua Tupi, de Gonçalves Dias, mistura vozes de várias procedências e épocas, e está inçado de erros. Dos mesmos males sofre o reverso do Dicionário Português-Brasiliano, que além do mais não obedece a plano algum: os verbos, p. ex., ora figuram com prefixos pessoais ora sem êles, donde grande confusão na disposição alfabética.
+
+Resultado da falta de material autêntico tupi, os interessados recorrem a dicionários dos dialetos guarani ou nheengatu, escritos quase todos  por diletantes ou entusiastas sem nenhum preparo lingüístico. Eis a razão por que vemos pelo Brasil a fora nomes «tupis» de cidades, edifícios, navios, etc. que os mais argutos estudiosos não sabem         explicar.
+
+É para ocorrer a essa falha que apresento ao púlbico êste Pequeno Vocabulário Tupi-Português, que só dever ser julgado dentro do caráter popular e prático que lhe dei. "Prático", porque não tem preocupações científicas, não explica, não decompõe, dão documenta nem compara, mas apenas apresenta as palvaras da língua. "Popular", na simplicidade da exposição e até na falta de técnica lexicográfica. Não traz indicações gramaticais, como _subst._, _adj._, _verbo_, a não ser quando indispensáveis à exata compreensão do sentido. Os nomes de animais e plantas são traduzidos sem rigor de sistemática, pelos conrrespondentes nomes populares, quando os há, ou por outros _aproximados). Nunca se indica o nome científico: quando muito a família.
+
+A ninugém ocorrerá, espero, ter tido eu a intenção de ser completo. Pelo contrário, dominou-me a preocupação da breveza, o que se pode ver até pelas dimensões dos verbetes que raramente ultrapassam uma linha. Não se iluda, porém, o leitor, comparando a aparecente escassez dêste Vocabulário com a abundância de outros como o de Batista Caetano para o guarani antigo ou o de Stradelli para o nheengatu. Estes autores, p. ex., abrem vernetes especiais para meros derivados de prefixos e sufixos. Quem conhece a língua sabe que os seus processos de derivação são riquíssimos, mas por outro lado tão regulares ou constantes que dispensam e tornam até impossível a indicação de cada caso. Para dar um só ex., ``nonga`` significa 
+***
       Também no estudo da toponímia popular de origem indií-
 gena, é indispensável ter em conta a correspondente documen-
 tação   histórica.    Decompor    topônimos  exclusivamente com o
