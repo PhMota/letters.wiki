@@ -175,36 +175,64 @@ sup.     superior
 tr.      transitivo                                                  é lexeológico, a cruz segue-se à pa-
                                         (*) — Quando   o neologismo
 v.       verbo                     lavra definida; quando é semântico, precede a acepção neológica,
-                                  A
- a! — pref. subjet. 1." p. eu
- a? — pref. conota idéia de arredondado
- -a — suf. de infin., ger., e de nomes em função não predicat..
-       nem vocat.
- á! — fruto, fruta; grão, semente; glande; fig. mano; caro
-       (companheiro ou amigo)
- á? — em compos. cabeça
- áo (t, t) — ger. irr. de ara : tomando-o
- ã — êste, -a, -s, -as, isto; eis aqui; eis que já (c. vis. ou inv.)
- aan(angái) — não ; nenhum, -a, ninguém; nada
- aan é — dizer não, negar
- aaneyme — se não, do contrário
- aáni — m. q. aan
+
+***
+
+# A
+
+a-¹ — _pref. subjet. 1.ª p._ eu
+
+a-² — _pref. conota idéia de_ arredondado
+
+-a — _suf. de infin., ger., e de nomes em função não predicat. nem vocat._
+
+á¹ — fruto, fruta; grão, semente; glande; _fig._ mano; caro (companheiro ou amigo)
+
+á² — _em compos._ cabeça
+
+á³ (t, t) — _ger. irr. de ara_: tomando-o
+
+ã — êste, -a, -s, -as, isto; eis aqui; eis que já (_c. vis. ou inv._)
+
+aan(angái) — não; nenhum, -a, ninguém; nada
+
+aan é — dizer não, negar
+
+aaneyme — se não, do contrário
+
+aáni — m. q. aan
+
 aanga (s) — provar, experimentar, tentar ; pronunciar
- aangaba (s) — sinal, imagem, medida
- aangara (s) — tentador; 7 demônio
+
+aangaba (s) — sinal, imagem, medida
+
+aangara (s) — tentador; 7 demônio
+
 aarô (s) — esperar
-aba! — id, saba
-aba? — defect. abrir, cortar
-aba* — cabelo                                      '
-aba* (s) — irr. pêlo (de h. e an.); pena, pluma
-abá! — índio, homem, pessoa
-abá?? — quem?
-abá abã? — quais as pessoas ?
+
+aba¹ — _id. saba_
+
+aba² — defect. abrir, cortar
+
+aba³ — cabelo                                      '
+
+aba (s) — irr. pêlo (de h. e an.); pena, pluma
+
+abá¹ — índio, homem, pessoa
+
+abá²? — quem?
+
+abá abá? — quais as pessoas?
+
 abá amó — alguém, certa(s) pessoa(s)
-abá bycagiiereyma — + virgem [mulher]
+
+abá bycagüereyma — virgem [mulher]
+
 abacatujaba — vard. peixe-galo
+
 abacaxi — abacaxi
-  22                       LEMOS BARBOSA                                             VOCABULÁRIO  TUPI-PORTUGUÊS            23
+
+***
   acaraãia — peixe-cão                                            aé!   pe: mesmo,   -a, -OS, -as
   acaramucu — peixe-porco; gudinho                                 aé? — outro, diferente
                                                                         —*
