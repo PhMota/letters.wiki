@@ -141,4 +141,4 @@ The goal of this project is to study both languages and writing systems.
 
 ### Vowels
 
-![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg)
+![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg) ![vowels chart](https://blogs.transparent.com/language-news/files/2015/02/IPA2.png)
