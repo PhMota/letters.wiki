@@ -139,3 +139,6 @@ The goal of this project is to study both languages and writing systems.
 |   round open       |     |     |     |     |     |     | ─ (ɶ)|     | ─ (ɒ)|     |     |
 |                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
 
+### Vowels
+
+![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg)
