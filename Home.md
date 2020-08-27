@@ -72,40 +72,17 @@ extra letters
 
 basic shapes
 
-a c (ɔ) f ı ȷ (ſ) k l n (u) o r s v (ʌ,‹) x z ─ -
+a c (ɔ) f ı ȷ (ſ) k l n (u) o r (ɾ) s v (ʌ,‹) x z ─ -
 
 combinations
 
-| a | b | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | w | x | y | z |
-|-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |
-| a |lɔ | c |cl |c- |ſ- |
+| a | b | c | d | e | f | g | h | i | j | k | l | m |
+|-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |
+| a |lɔ | c |cl |c- |ſ- |cȷ |ln |ı· |ȷ· |l‹ |l  |nn |
 
-a = a
-b = 
-c = c
-d = c + l
-e = c + ─
-f = 
-g = c + ȷ
-h = l + n
-i = ı + ·
-j = ȷ + ·
-k = l + ‹
-l = l
-m = n + n
-n = n
-o = o
-p = l + ɔ
-q = c + l
-r = ı + c
-s = s
-t = 
-u = u
-v = v
-w = v + v
-x = 
-y = v + ȷ
-z = z
+| n | o | p | q | r | s | t | u | v | w | x | y | z |
+|-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |-- |
+| n | o |lɔ |cl |ıɾ |s  |ȷ- | u | v |vv |›‹ |vȷ |z  |
 
 ## Cyrillic ─ Кири́ллица
 
