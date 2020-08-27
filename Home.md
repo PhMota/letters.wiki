@@ -141,4 +141,7 @@ The goal of this project is to study both languages and writing systems.
 
 ### Vowels
 
-![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg) ![vowels chart](https://blogs.transparent.com/language-news/files/2015/02/IPA2.png)
+![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg) 
+![vowels chart](https://blogs.transparent.com/language-news/files/2015/02/IPA2.png)
+![consonants diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/IPA-euler-manners-features.svg/572px-IPA-euler-manners-features.svg.png)
+![full IPA chart](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/IPA_chart_2020.svg/463px-IPA_chart_2020.svg.png)
