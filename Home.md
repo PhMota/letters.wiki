@@ -60,6 +60,19 @@ The goal of this project is to study both languages and writing systems.
 | russian    | одного языка никогда не бывает   |
 | yoruba     | èdè kan kò tó rí rárá            | | | le bangu co selte'i na banzu no roi |
 
+## Latin
+
+letters
+
+a b c d e f g h i j k l m n o p q r s t u w x y z
+
+extra letters
+
+ø þ æ ß ð đ ŋ ħ ł µ
+
+ảʠʂɼƭỷủⱳẻƥảʂɗƙȥƈʋɓɲɱĸ
+
+ąęųįǫăĕŭĭąāūȧẇ
 
 ## Cyrillic ─ Кири́ллица
 
