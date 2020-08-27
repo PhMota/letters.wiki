@@ -64,15 +64,15 @@ The goal of this project is to study both languages and writing systems.
 
 letters
 
-a b c d e f g h i j k l m n o p q r s t u w x y z
+a b c d e f g h i j k l m n o p q r s t u v w x y z
 
 extra letters
 
-ø þ æ ß ð đ ŋ ħ ł µ
+ø þ æ ß ð đ ŋ ħ ł µ ʋ ɓ ɲ ɱ ĸ
 
-ảʠʂɼƭỷủⱳẻƥảʂɗƙȥƈʋɓɲɱĸ
+basic shapes
 
-ąęųįǫăĕŭĭąāūȧẇ
+a c j l n r s v x z
 
 ## Cyrillic ─ Кири́ллица
 
