@@ -11,8 +11,8 @@ The goal of this project is to study both languages and writing systems.
 |   voiced plosive   | b   |     |     | d   |     | ɖ   | ɟ   | g   | ɢ   |     |     |
 | unvoiced sibilant  |     |     |     | s   | ʃ   | ʂ   | ɕ   |     |     |     |     |
 |   voiced sibilant  |     |     |     | z   | ʒ   | ʐ   | ʑ   |     |     |     |     |
-| unvoiced aff sib   |     |     |     | ts  | t̠ʃ  | ʈʂ  | tɕ  |     |     |     |     |
-|   voiced aff sib   |     |     |     | dz  | d̠ʒ  | ɖʐ  | dʑ  |     |     |     |     |
+| unvoiced aff sib   |     |     |     | ts  | tʃ  | ʈʂ  | tɕ  |     |     |     |     |
+|   voiced aff sib   |     |     |     | dz  | dʒ  | ɖʐ  | dʑ  |     |     |     |     |
 | unvoiced fricative | ɸ   | f   | θ   |     |     |     | ç   | x   | χ   | ħ   | h   |
 |   voiced fricative | β   | v   | ð   |     |     |     | ʝ   | ɣ   | ʁ   | ʕ   | ɦ   |
 | unvoiced affricative|    |     |     |     |     |     | cç  | kx  | qχ  |     | ʔh  |
@@ -72,7 +72,36 @@ extra letters
 
 basic shapes
 
-a c j l n r s v x z
+a c (ɔ) f ı ȷ (ſ) k l n (u) o r s v (ʌ,‹) x z ─ -
+
+combinations
+
+a = a
+b = l + ɔ
+c = c
+d = c + l
+e = c + ─
+f = ſ + -
+g = c + ȷ
+h = l + n
+i = ı + ·
+j = ȷ + ·
+k = l + ‹
+l = l
+m = n + n
+n = n
+o = o
+p = l + ɔ
+q = c + l
+r = ı + c
+s = s
+t = 
+u = u
+v = v
+w = v + v
+x = 
+y = v + ȷ
+z = z
 
 ## Cyrillic ─ Кири́ллица
 
