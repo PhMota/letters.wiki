@@ -139,6 +139,46 @@ The goal of this project is to study both languages and writing systems.
 |   round open       |     |     |     |     |     |     | ─ (ɶ)|     | ─ (ɒ)|     |     |
 |                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
 
+## Hiragana ─ ひらがな
+
+|                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
+|--:                 |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |:--:  |
+|   nasal            | まみむめも (m)|   (ɱ)|      | なにぬねの (n)|      |   (ɳ)|   (ɲ)|   (ŋ)|   (ɴ)|      |      |
+| unvoiced plosive   | ぱぴぷぺぽ (p)|      |      | たてと (t)|      |   (ʈ)|   (c)| かきくけこ (k)|   (q)|   (ʡ)|   (ʔ)|
+|   voiced plosive   | ばびぶべぼ (b)|      |      | だぢづでど (d)|      |   (ɖ)|   (ɟ)| がぎぐげご (g)|   (ɢ)|      |      |
+| unvoiced sibilant  |      |      |      | さすせそ  (s)| し (ʃ)|   (ʂ)| し (ɕ)|      |      |      |      |
+| emphatic sibilant  |      |      |      |  (sˤ)|  (ʃˤ)|  (ʂˤ)|  (ɕˤ)|      |      |      |      |
+| emphatic plosive   |      |      |      |  (dˤ)|      |      |      |      |      |      |      |
+| emphatic plosive   |      |      |      |  (tˤ)|      |      |      |      |      |      |      |
+| emphatic plosive   |      |      |  (ðˤ)|      |      |      |      |      |      |      |      | 
+|   voiced sibilant  |      |      |      | ざずぜぞ  (z)|   (ʒ)|   (ʐ)| じ  (ʑ)|      |      |      |      |
+| unvoiced aff sib   |      |      |      | つ (ts)|  (tʃ)|  (ʈʂ)| ち (tɕ)|      |      |      |      |
+|   voiced aff sib   |      |      |      |  (dz)|  (dʒ)|  (ɖʐ)| じ (dʑ)|      |      |      |      |
+| unvoiced fricative | ふ (ɸ)|   (f)|   (θ)|      |      |      | ひ  (ç)|   (x)|   (χ)|   (ħ)| はへほ (h)|
+|   voiced fricative |   (β)|   (v)|   (ð)|      |      |      |   (ʝ)|   (ɣ)|   (ʁ)|   (ʕ)|   (ɦ)|
+| unvoiced affricative|     |      |      |      |      |      |  (cç)|  (kx)|  (qχ)|      |  (ʔh)|
+|   voiced affricative|     |      |      |      |      |      |  (ɟʝ)|  (ɡɣ)|      |  (ʡʢ)|      |
+|   approximant      |      |   (ʋ)|      |   (ɹ)|      |   (ɻ)| やゆよ (j)|   (ɰ)|      |      |      |
+|  labialized apprx  |      |      |      |      |      |      |   (ɥ)| わゐゑを (w)|      |      |      |
+|   tap or flap      |      |   (ⱱ)|      | らりるれろ (ɾ)|      |   (ɽ)|      |      |      |      |      |
+|   trill            |      |   (ʙ)|      |   (r)|      |      |      |      |   (ʀ)|      |      |
+|lateral approximant |      |      |      |   (l)|      |   (ɭ)|   (ʎ)|   (ʟ)|      |      |      |
+|voiced lateral fric |      |      |      |   (ɬ)|      |      |      |      |      |      |      |
+| unvoiced ltrl fric |      |      |      |   (ɮ)|      |      |      |      |      |      |      |
+| click              |   (ʘ)|      |   (ǀ)|   (ǁ)|   (ǃ)|      |   (ǂ)|      |      |      |      |
+| unround close vwls |      |      |      |      |      |      | い (i)|   (ɨ)|   (ɯ)|      |      |
+| round close vwls   |      |      |      |      |      |      |   (y)|   (ʉ)| う (u)|      |      |
+| round nearclose    |      |      |      |      |      |      |   (ɪ)|   (ʏ)|   (ʊ)|      |      |
+| unround close-mid  |      |      |      |      |      |      | え (e)|   (ɘ)|   (ɤ)|      |      |
+|   round close-mid  |      |      |      |      |      |      |   (ø)|   (ɵ)| お (o)|      |      |
+|   round mid        |      |      |      |      |      |      |   (ø̞)|   (ə)|   (o̞)|      |      |
+| unround open-mid   |      |      |      |      |      |      |   (ɛ)|   (ɜ)|   (ʌ)|      |      |
+|   round open-mid   |      |      |      |      |      |      |   (œ)|   (ɞ)|   (ɔ)|      |      |
+| unround near-open  |      |      |      |      |      |      |   (æ)|   (ɐ)|      |      |      |
+| unround open       |      |      |      |      |      |      | あ (a)|   (ä)|   (ɑ)|      |      |
+|   round open       |      |      |      |      |      |      |   (ɶ)|      |   (ɒ)|      |      |
+|                    |blabl |lbdtl |dentl |alvlr |pstlv |rtflx |paltl |velar |uvulr |phrng |glttl |
+
 ### Vowels
 
 ![polar vowels](https://www.routledgehandbooks.com/assets/9780203103890/graphics/fig00011.jpg) 
