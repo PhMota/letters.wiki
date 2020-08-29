@@ -4,6 +4,16 @@ The Complete Lojban Book `http://lojban.org/publications/cll/cll_v1.1_book.pdf` 
 
 Lojban is a spoken language using the following phonemes (allophones marked in parenthesis)
 
+Given the prevalence of writing system usages [writing system]`https://en.wikipedia.org/wiki/List_of_writing_systems`
+|writing system   |type    |population|major languages
+|--               |--      |--        |--
+|latin            |alphabet|4900      |
+|chinese 汉字      |logogram|1340      |
+|arabic العربية      |abugida|660        |
+|devanagari देवनागरी |abugida|608        |
+|cyrillic кирилица|alphabet|250       |
+|hangul 한글       |featural|80        |
+
 |            |manner|place|labial    |labial   |apical   |laminar   |subapic  |dorsal   |dorsal   |dorsal |       |
 |            |             |bilab    |labdent  |alvl     |pstalv    |retro    |palatal  |velar    |uvular |glottal|
 |--          |--           |--       |--       |--       |--        |--       |--       |--       |--     |--     |
@@ -20,7 +30,7 @@ Lojban is a spoken language using the following phonemes (allophones marked in p
 |vocoid cont |vowels       |         |         |         |         |         |e e  ॆ [ɛ]|         |o o  ॊ [ɔ]|       |
 |vocoid cont |vowels       |         |         |         |         |         |a a  ा [a]|         |a a  ा [ɑ]|       |
 
-The language is structured based on the mathematical first order logic principle also known as predicate logic. The sentence **bridi** structure in lojban in based on predicates **selbri** and arguments **sumti**.
+The language is structured based on the mathematical first order logic principle also known as predicate logic. The sentence **bridi, бриди, बरिदि** structure in lojban in based on predicates **selbri, ceлбри, स ॆलबरि** and arguments **sumti, cумти, स ुमत ि**.
 
 There are also the basic **sumti** expressing self contained concepts
 
