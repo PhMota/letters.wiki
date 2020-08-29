@@ -23,7 +23,7 @@ Lojban is a spoken language using the following phonemes (allophones marked in p
 |ocl obst    | unv plsv    |p ـپـ प п ㅍ [p]|         |t ـتـ त т ㅌ [t]|          |         |         |k ـكـ क к ㅋ [k]|       |       |
 |ocl cont    | voiced plsv |b ـبـ ब б ㅂ [b]|         |d ـد द д ㄷ [d]|          |         |         |g ـگـ ग г ㄱ [g]|       |       |
 |ocl nasal   | nasal       |m ـمـ म м ㅁ [m]|         |n ـنـ न н ㄴ [n]|          |         |         |n ـنـ न н ㄴ [ŋ]|       |       |
-|sibilant    | unv fric    |f ـفـ फ़ ф ㄲ [ɸ]|f ـفـ फ़ ф ㄲ [f]|s ـسـ स с ㅅ [s]|c ـشـ श ш ㅆ [ʃ]|c ـشـ श ш ㅆ [ʂ]|         |x ـخـ ख़ х ㅇ [x]|       |' ـهـ ह ' ㅇ [h]|
+|sibilant    | unv fric    |f ـفـ फ़ ф ㄲ [ɸ]|f ـفـ फ़ ф ㄲ [f]|s ـسـ स с ㅅ [s]|c ـشـ श ш ㅊ [ʃ]|c ـشـ श ш ㅊ [ʂ]|         |x ـخـ ख़ х ㅇ [x]|       |' ـهـ ह ' ㅇ [h]|
 |sibilant    | voi fric    |v ـو व в ㅃ [β]|v ـو व в ㅃ [v]|z ـز ज़ з ㅈ [z]|j ـجـ ज ж ㅉ [ʒ]|j ـجـ ज ж ㅉ [ʐ]|         |          |       |' ـهـ ह ' ㅎ [ɦ]|
 |vibr lat    |tap or flap  |         |         |r ـر र р ㄸ [ɾ]|          |( )      |         |          |       |       |
 |vocoid cont |approx       |         |         |r ـر र р ㄸ [ɹ]|          |r ـر र р ㄸ [ɻ]|i ـِ ी и ㅣ [j]|u ـُ ू у ㅜ [w]|       |       |
@@ -39,5 +39,116 @@ The language is structured based on the mathematical first order logic principle
 
 There are also the basic **sumti** expressing self contained concepts
 
-Since Chinese is a logogram, let us try to express the predicate root words **gismu, گِسمُ, гисму, गीसमू, 닛무**
+Since Chinese is a logogram, let us try to express the predicate root words **gismu, گِسمُ, гисму, गीसमू, 닛무** in chinese logograms 汉字. 
+This allows for the possibility that the writting becomes universal.
+There are approximately 1350 and more than 3000 chinese characters which allows for the matching of the rough concepts, however this would require that the speaker memorizes both the meaning and pronunciation of each gismu independently making the language heavily dependent of the previous knowledge of chinese.
+In order to avoid this, we will construct the gismu using basic self explanatory chinese characters not following the chinese rules in order to dramatically reduce the number of characters to be memorized.
+On the other hand, we will also construct the lojban words based on these characters also dramatically reducing the number of gismu to be remembered.
+The basic words to be matched will follow the proposed 120 concepts from [toki pona](http://tokipona.net/tp/janpije/dictionary.php) language which aims for a minimum vocabulary.
+In this way, we will use toki pona basic concepts with lojban gismu using chinese characters to describe the relations.
+The gramatical particles cmavo from lojban will be written using writing system.
+
+[gismu](https://la-lojban.github.io/sutysisku/en/#)
+[汉字](https://translate.google.com/#view=home&op=translate&sl=en&tl=zh-CN)
+[chinese radicals](https://www.mdbg.net/chinese/dictionary?page=radicals)
+
+The concepts are ordered by development requierements for animals and humans
+
+|concept        |type           |toki pona|meaning     | gismu + rafsi       |predicate                    | chinese character         |
+|--             |--             |--       |--          |--                   |--                           |--                         |
+|parent         |family         |mama     |caretaker   |rirni (rir rirn)     |is parent of [child]         |父(father)                 |
+|hungry         |bodily function|moku     |food        |xagji (xagj)         |hungers for [food]           |ㄙ(食(feed), 吃(eat), 尝(flavor))|
+|pain           |               |pakala   |harmed      |cortu                |hurts at [locus]             | |
+|hear           |               |kute     |hear        |tirna (tin tirn)     |hears [sound] against [noise]|斤(听(hear))                |
+|person         |               |jan      |human       |remna (rem re'a remn)|is human                     |人(person)                  |
+|container      |               |poki     |container   |vasru (vas vau vasr) |contains/holds [content]     |凵(receptacle)              |
+|mouth          |               |uta      |mouth       |moklu                |mouth of [object]            |口(mouth)                   |
+|               |               |         |            |                     |                             |土(soil)                    |
+|               |               |sewi     |highest part|gapru (gap gapr)     |is above [to] [reference]    |上(top)                   |
+|               |               |         |            |cnita (nit ni'a cnit)|is below [to] [reference]    |下(down)                    |
+|               |               |         |            |                     |                             |个(single,piece)            |
+|               |               |         |            |                     |                             |丫(bifurcated)              |
+|               |               |         |            |                     |                             |中(center)                  |
+|               |               |         |            |                     |                             |丰(abundant)                |
+|               |               |         |            |                     |                             |主(master)                  |
+|               |               |         |            |                     |                             |乂(control)                 |
+|               |               |         |            |                     |                             |亇(hammer)                  |
+|               |               |         |            |                     |                             |于(on top of)               |
+|               |               |         |            |                     |                             |云(speak)                   |
+|               |               |         |            |                     |                             |互(mutual)                  |
+|               |               |         |            |                     |                             |井(pit)                     |
+|               |               |         |            |                     |                             |亘(through)                 |
+|               |               |         |            |                     |                             |內(inside)                  |
+|               |               |         |            |                     |                             |夂(go)                      |
+|               |               |         |            |                     |                             |夕(night)                   |
+|               |               |         |            |                     |                             |大(big)                     |
+|               |               |         |            |                     |                             |天(sky)                     |
+|               |               |         |            |                     |                             |太(very,extreme)            |
+|               |               |         |            |                     |                             |夫(adult)                   |
+|               |               |         |            |                     |                             |夭(young)                   |
+|               |               |         |            |                     |                             |央(conclude)                |
+|               |               |         |            |                     |                             |头(head)                    |
+|               |               |         |            |                     |                             |失(mistake)                 |
+|               |               |         |            |                     |                             |夹(between)                 |
+|               |               |         |            |                     |                             |子(offspring)               |
+|               |               |         |            |                     |                             |孓(beautiful)               |
+|               |               |         |            |                     |                             |寸(small)                   |
+|               |               |         |            |                     |                             |小(small, insignificant)   |
+|               |               |         |            |                     |                             |少(few, less)              |
+|               |               |         |            |                     |                             |尢(weak)                   |
+|               |               |         |            |                     |                             |尤(special, particular)    |
+|               |               |         |            |                     |                             |尸(corpse)                 |
+|               |               |         |            |                     |                             |屮(sprout)                 |
+|               |               |         |            |                     |                             |屯(village)                |
+|               |               |         |            |                     |                             |山(mountain, peak)         |
+|               |               |         |            |                     |                             |川(river)                  |
+|               |               |         |            |                     |                             |工(work)                   |
+|               |               |         |            |                     |                             |左(left)                   |
+|               |               |         |            |                     |                             |巨(large, great)           |
+|               |               |         |            |                     |                             |己(personal, private)      |
+|               |               |         |            |                     |                             |巴(greatly desire)         |
+|               |               |         |            |                     |                             |帀(revolve, turn)          |
+|               |               |         |            |                     |                             |市(market, trade)          |
+|               |               |         |            |                     |                             |干(oppose)                 |
+|               |               |         |            |                     |                             |平(flat)                   |
+|               |               |         |            |                     |                             |广(wide)                   |
+|               |               |         |            |                     |                             |廴(go)                     |
+|               |               |         |            |                     |                             |开(open, begin)            |
+|               |               |         |            |                     |                             |弋(catch)                  |
+|               |               |         |            |                     |                             |弓(curved)                 |
+|               |               |         |            |                     |                             |当(accept)                 |
+|               |               |         |            |                     |                             |彡(hair)                   |
+|               |               |         |            |                     |                             |心(heart, mind)            |
+|               |               |         |            |                     |                             |必(sure, must)             |
+|               |               |         |            |                     |                             |手(hand)                   |
+|               |               |         |            |                     |                             |才(ability,only)           |
+|               |               |         |            |                     |                             |水(water,liquid)           |
+|               |               |         |            |                     |                             |氷(ice,cold)               |
+|               |               |         |            |                     |                             |永(forever)                |
+|               |               |         |            |                     |                             |犬(dog)                    |
+|               |               |         |            |                     |                             |艸(grass)                  |
+|               |               |         |            |                     |                             |辶(walk)                   |
+|               |               |         |            |                     |                             |阝(place)                  |
+|               |               |         |            |                     |                             |门(gate, opening)          |
+|               |               |         |            |                     |                             |闪(avoid,evade)            |
+|               |               |         |            |                     |                             |飞(fly)                    |
+|               |               |         |            |                     |                             |马(horse)                  |
+|               |               |         |            |                     |                             |戈(spear)                  |
+|               |               |         |            |                     |                             |戶(family)                 |
+|               |               |         |            |                     |                             |支(pay)                    |
+|               |               |         |            |                     |                             |文(culture)                |
+|               |               |         |            |                     |                             |方(rectangle)              |
+|               |               |         |            |                     |                             |日(sun,day)                |
+|               |               |         |            |                     |                             |月(moon)                   |
+|               |               |         |            |                     |                             |木(tree)                   |
+|               |               |         |            |                     |                             |朩(wait)                   |
+|               |               |         |            |                     |                             |末(final)                  |
+|               |               |         |            |                     |                             |本(root,origin)            |
+|               |               |         |            |                     |                             |术(skill)                  |
+|               |               |         |            |                     |                             |来(come,return)            |
+|               |               |         |            |                     |                             |朿(stab)                   |
+|               |               |         |            |                     |                             |杀(kill, hurt)             |
+|               |               |         |            |                     |                             |                           |
+|               |               |         |            |                     |                             |                           |
+|               |               |         |            |                     |                             |                           |
 
