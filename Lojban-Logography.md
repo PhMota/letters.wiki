@@ -34,9 +34,25 @@ Lojban is a spoken language using the following phonemes (allophones marked in p
 Syllabary
 |bilabial| ─ |a |e |i |o |u |y |alveolar|─ |a |e |i |o |u |y |
 |--      |-- |--|--|--|--|--|--|--      |--|--|--|--|--|--|--|
-|b       |バ |ば |べ|び|ぼ |び|ブ|t       |タ゚ |た゚|て゚|ち゚ |と゚|つ゚|ツ゚ |
-|p       |パ |ぱ |ぺ|ぷ|ぽ |ぴ|プ|d       |ダ |だ|で|ぢ |ど|づ|ヅ |
+|p       |パ |ぱ |ぺ|ぷ|ぽ |ぴ|プ|t       |タ゚ |た゚|て゚|ち゚ |と゚|つ゚|ツ゚ |
+|b       |バ |ば |べ|び|ぼ |び|ブ|d       |ダ |だ|で|ぢ |ど|づ|ヅ |
 |m       |マ |ま |め|み|も |む|ム|n       |ナ |な|ね|に |の|ぬ|ヌ |
+|velar   | ─ |a |e |i |o |u |y |alveolar|─ |a |e |i |o |u |y |
+|k       |カ゚ |か゚ |け゚|き゚|こ゚ |く゚|ク゚|
+|g       |ガ |が |げ|ぎ|ご |ぐ|グ|
+|x       |カ |か |け|き|こ |く|ク|
+|lbdntl  | ─ |a |e |i |o |u |y |
+|f       |
+|v       |
+|sibilant| ─ |a |e |i |o |u |y |
+|s       |サさせしそすス
+|z       |サさせしそすス
+|ʃ       |サさせしそすス
+|ʒ       |
+|ltrl tap|
+|ɾ       |ラられりろるル
+|l       |ラられりろるル
+|h       |ハはへひほふフ
 
 Some choices were made to accomodate for the limitations of input methods. Online keyboards are available for [ٱلْعَرَبِيَّة](https://www.free-online-writing.com/farsi-persian-keyboard.html), [देवनागरी](https://www.lexilogos.com/keyboard/devanagari.htm), [кирилица](https://www.lexilogos.com/keyboard/russian.htm) and [한글](https://www.free-online-writing.com/korean-keyboard.html). [](https://unicode-table.com/en/blocks/hiragana/)
 
