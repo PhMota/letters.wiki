@@ -69,7 +69,7 @@ The basic words to be matched will follow the proposed 120 concepts from [toki p
 In this way, we will use toki pona basic concepts with lojban gismu using chinese characters to describe the relations.
 The gramatical particles cmavo from lojban will be written using writing system.
 
-[gismu](https://la-lojban.github.io/sutysisku/en/#) **la sitysisku, lͣ sͥtͮsͥskͧ, لَ سِتْسِسكُ, ला सीतृसीसकू, лa ситъсиску, 라 시트싯구**
+[gismu](https://la-lojban.github.io/sutysisku/en/#) **la sutysisku, lͣ sͥtͮsͥskͧ, لَ سِتْسِسكُ, ला सीतृसीसकू, лa ситъсиску, 라 시트싯구**
 [汉字](https://translate.google.com/#view=home&op=translate&sl=en&tl=zh-CN)
 [chinese radicals](https://www.mdbg.net/chinese/dictionary?page=radicals)
 
@@ -173,3 +173,22 @@ The concepts are ordered by development requierements for animals and humans
 |               |               |         |            |                     |                             |                           |
 |               |               |         |            |                     |                             |                           |
 
+
+useful [phrases](https://omniglot.com/language/phrases/lojban.htm) in lojban
+
+|english                     |IPA                 |latin               |ٱلْعَرَبِيَّة        |
+|--                          |--                  |--                  |--           |
+|welcome                     |fihi                |fi'i                | ِهِف         |
+|hello                       |ʃɔj                 |coi                 | شّي         |
+|how are you                 |do mo               |do mo               | ّدّ م         |
+|what's your name?           |ma ʃmene do         |ma cmene do         | ّمَ شمٕنٕ د     |
+|where are you from?         |do xabju ma         |do xabju ma         | َدّ خَجبُ م     |
+|I understand                |mi ʒimpe            |mi jimpe            | ٕمِ جِمپ       |
+|I don't know                |mi na dʒuno         |mi na djuno         | ّمِ ن دجُن      |
+|please say that again       |ʃusku krefu pehu    |cusku krefu pe'u    | ُشُُُسکُ پرفُ پٕه  |
+|do you speak Lojban?        |xu ʒbobaw do        |xu jbobau do        | ّخُ جببَو د      |
+|sorry                       |ʔuhu                |.u'u                | ُغُه           |
+|please                      |pehu do             |pe'u do             | ّپٕهُ د         |
+|thank you                   |kihe                |ki'e                | ٕکِه           |
+|I love you                  |mi do prami         |mi do prami         | ِمِ دّ پرَم       |
+|One language is never enough|pa bangu noroj banzu|pa bangu noroi banzu| ُپَ بَنگوُ نّرّی بَنزو |
