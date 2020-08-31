@@ -15,7 +15,8 @@ Given the prevalence of writing system usages [writing system](https://en.wikipe
 |hangul 한글       |featural|80        |korean(79) |
 
 
-Lojban is a spoken language using the following phonemes (allophones marked in parenthesis)
+Lojban is a spoken language using the following phonemes (allophones marked in parenthesis) 
+शोी
 
 |            |             |bilab         |labdent       |alvl          |pstalv          |palatal     |velar         |uvular            | glottal          |
 |--          |--           |--            |--            |--            |--              |--          |--            |--                |--               |
@@ -176,19 +177,19 @@ The concepts are ordered by development requierements for animals and humans
 
 useful [phrases](https://omniglot.com/language/phrases/lojban.htm) in lojban
 
-|english                     |IPA                 |latin               |ٱلْعَرَبِيَّة        |
-|--                          |--                  |--                  |--           |
-|welcome                     |fihi                |fi'i                | ِهِف         |
-|hello                       |ʃɔj                 |coi                 | شّي         |
+|english                     |IPA                 |latin               |ٱلْعَرَبِيَّة        |देवनागरी
+|--                          |--                  |--                  |--          |--
+|welcome                     |fihi                |fi'i                | فِهِ          |फ़ीही
+|hello                       |ʃɔj                 |coi                 | شّي         |शोी
 |how are you                 |do mo               |do mo               | ّدّ م         |
 |what's your name?           |ma ʃmene do         |ma cmene do         | ّمَ شمٕنٕ د     |
 |where are you from?         |do xabju ma         |do xabju ma         | َدّ خَجبُ م     |
 |I understand                |mi ʒimpe            |mi jimpe            | ٕمِ جِمپ       |
-|I don't know                |mi na dʒuno         |mi na djuno         | ّمِ ن دجُن      |
-|please say that again       |ʃusku krefu pehu    |cusku krefu pe'u    | ُشُُُسکُ پرفُ پٕه  |
-|do you speak Lojban?        |xu ʒbobaw do        |xu jbobau do        | ّخُ جببَو د      |
+|I don't know                |mi na dʒuno         |mi na djuno         | ّمِ نَ دجُن      |
+|please say that again       |ʃusku krefu pehu    |cusku krefu pe'u    | ُشُسکُ پرفُ پٕه  |
+|do you speak Lojban?        |xu ʒbobaw do        |xu jbobau do        | ّخُ جبّبَو د      |
 |sorry                       |ʔuhu                |.u'u                | ُغُه           |
 |please                      |pehu do             |pe'u do             | ّپٕهُ د         |
 |thank you                   |kihe                |ki'e                | ٕکِه           |
 |I love you                  |mi do prami         |mi do prami         | ِمِ دّ پرَم       |
-|One language is never enough|pa bangu noroj banzu|pa bangu noroi banzu| ُپَ بَنگوُ نّرّی بَنزو |
+|One language is never enough|pa bangu noroj banzu|pa bangu noroi banzu| پَ بَنگوُ نّرّي بَنزْ |
