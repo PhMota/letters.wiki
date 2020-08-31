@@ -32,11 +32,11 @@ Lojban is a spoken language using the following phonemes (allophones marked in p
     |             |
 
 Syllabary
-|bilabial| ─ |a |e |i |o |u |y |
-|--      |-- |--|--|--|--|--|--|
-|b       |バ |ば |べ|び|ぼ |び|ブ|
-|p       |パ |ぱ |ぺ|ぷ|ぽ |ぴ|プ|
-|m       |マ |ま |め|み|も |む|ム|
+|bilabial| ─ |a |e |i |o |u |y |alveolar|─ |a |e |i |o |u |y |
+|--      |-- |--|--|--|--|--|--|--      |--|--|--|--|--|--|--|
+|b       |バ |ば |べ|び|ぼ |び|ブ|t       |タ゚ |た゚|て゚|ち゚ |と゚|つ゚|ツ゚ |
+|p       |パ |ぱ |ぺ|ぷ|ぽ |ぴ|プ|d       |ダ |だ|で|ぢ |ど|づ|ヅ |
+|m       |マ |ま |め|み|も |む|ム|n       |ナ |な|ね|に |の|ぬ|ヌ |
 
 Some choices were made to accomodate for the limitations of input methods. Online keyboards are available for [ٱلْعَرَبِيَّة](https://www.free-online-writing.com/farsi-persian-keyboard.html), [देवनागरी](https://www.lexilogos.com/keyboard/devanagari.htm), [кирилица](https://www.lexilogos.com/keyboard/russian.htm) and [한글](https://www.free-online-writing.com/korean-keyboard.html). [](https://unicode-table.com/en/blocks/hiragana/)
 
