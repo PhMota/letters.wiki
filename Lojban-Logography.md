@@ -53,7 +53,7 @@ The basic words to be matched will follow the proposed 120 concepts from [toki p
 In this way, we will use toki pona basic concepts with lojban gismu using chinese characters to describe the relations.
 The gramatical particles cmavo from lojban will be written using writing system.
 
-[gismu](https://la-lojban.github.io/sutysisku/en/#) **la sitysisku, ُلَ سِتْسِسكُ ,لَ سِتْسِسك, ला सीतृसीसकू, лa ситъсиску, 라 시트싯구**
+[gismu](https://la-lojban.github.io/sutysisku/en/#) **la sitysisku, lͣ sͥtͮsͥskͧ, لَ سِتْسِسكُ, ला सीतृसीसकू, лa ситъсиску, 라 시트싯구**
 [汉字](https://translate.google.com/#view=home&op=translate&sl=en&tl=zh-CN)
 [chinese radicals](https://www.mdbg.net/chinese/dictionary?page=radicals)
 
