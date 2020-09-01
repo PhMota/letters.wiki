@@ -144,17 +144,83 @@ The concepts are ordered by development requierements for animals and humans
 |125|               |               |         |            |                     |                             |羽(wing)                |
 ||               |               |         |            |                     |                             |耒(plow)                   |
 ||               |               |         |            |                     |                             |耳(ear)
+||               |               |         |            |                     |                             |聿(write)
+||               |               |         |            |                     |                             |肉(flesh)
+|130|               |               |         |            |                     |                             |自(private,self)
+||               |               |         |            |                     |                             |至(reach)
+||               |               |         |            |                     |                             |舌(tongue)
+||               |               |         |            |                     |                             |舍(house)
+||               |               |         |            |                     |                             |舟(boat)
+|135|               |               |         |            |                     |                             |良(good)
+||               |               |         |            |                     |                             |色(color)
+||               |               |         |            |                     |                             |虫(insect)
+||               |               |         |            |                     |                             |角(horn)
+||               |               |         |            |                     |                             |言(speak)
+|140|               |               |         |            |                     |                             |谷(valley)
+||               |               |         |            |                     |                             |貝(currency)
+||               |               |         |            |                     |                             |身(body)
+||               |               |         |            |                     |                             |辛(bitter)
+||               |               |         |            |                     |                             |釆(distinguish)
+|145|               |               |         |            |                     |                             |采(gather)
+||               |               |         |            |                     |                             |金(gold)
+||               |               |         |            |                     |                             |門(gate)
+||               |               |         |            |                     |                             |雨(rain)
+||               |               |         |            |                     |                             |隶(servant)
+|150|               |               |         |            |                     |                             |非(oppose)
+||               |               |         |            |                     |                             |鱼(fish)
+||               |               |         |            |                     |                             |卤(salt)
+||               |               |         |            |                     |                             |面(face,surface)
+||               |               |         |            |                     |                             |音(sound)
+|155|               |               |         |            |                     |                             |頁(leaf)
+||               |               |         |            |                     |                             |食(eat,food)
+||               |               |         |            |                     |                             |首(head)
+||               |               |         |            |                     |                             |香(fragant)
+||               |               |         |            |                     |                             |馬(horse)
+|160|               |               |         |            |                     |                             |高(high)
+||               |               |         |            |                     |                             |鬥(struggle,compete)
+||               |               |         |            |                     |                             |魚(fish)
+||               |               |         |            |                     |                             |鳥(bird)
+||               |               |         |            |                     |                             |黄(yellow)
+|165|               |               |         |            |                     |                             |黑(black,evil)
+||               |               |         |            |                     |                             |黒(black,evil)
+||               |               |         |            |                     |                             |鼻(nose)
+||               |               |         |            |                     |                             |省(examine)
+||               |               |         |            |                     |                             |屌(penis)
+|170|               |               |         |            |                     |                             |血(blood)
+||               |               |         |            |                     |                             |宫(palace)
+||               |               |         |            |                     |                             |压(press)
+||               |               |         |            |                     |                             |宁(peace,calm)
+||               |               |         |            |                     |                             |气(air,smell,angry)
+|170|               |               |         |            |                     |                             |気(das,steam)
+||               |               |         |            |                     |                             |宫(palace)
+||               |               |         |            |                     |                             |压(press)
+||               |               |         |            |                     |                             |宁(peace,calm)
+||               |               |         |            |                     |                             |气(gas,smell,angry,steam)
+|175|               |               |         |            |                     |                             |気(gas,steam)
+||               |               |         |            |                     |                             |火(fire,hot)
 ||               |               |         |            |                     |                             |
 ||               |               |         |            |                     |                             |
-|130|               |               |         |            |                     |                             |
 ||               |               |         |            |                     |                             |
-||               |               |         |            |                     |                             |
-||               |               |         |            |                     |                             |                           |
-||               |               |         |            |                     |                             |                           |
-|135|               |               |         |            |                     |                             |                |
-||               |               |         |            |                     |                             |                   |
-||               |               |         |            |                     |                             |                           |
-||               |               |         |            |                     |                             |                           |
-||               |               |         |            |                     |                             |                           |
 
+## cmavo
 
+|IPA |latin|arabic|devanagari|cyrillic|function
+|--  |--   |--    |--        |--      |--
+|cu  |cu   |شُ    |          |        |predicate starter
+|ku  |ku   |كُ     |          |        |predicate ending 
+|cuhe|cu'e |      |          |        |tense/modal question
+
+## gismu
+
+Let us consider the most basic concepts on an evolutionary and human basis.
+Concepts need brains and brains coordenate movement and process sensorial inputs.
+Evolutionarily, senses are required for movement and not the other way around.
+The first sense temperature sensation since all organisms need to keep temperature betweens set levels for the proper funcitonning of the chemical reactions that sustain life.
+A option for logogram for cold is ice, since water below livable temperature freezes and vapor for hot for the anaolgous reason.
+
+氺 is cold by [standard]; lenku(lek, lenk)
+气 is hot by [standard]; glare(gla, glar)
+
+The next sense is related to the organism needs. Water is essencial and purely drinking was the first for of absorbing the needed ingredients to keep the organism fed.
+
+水 drinks/imbibes/consume [liquid] from [source]; pinxe(pix, pinx)
