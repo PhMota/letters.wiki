@@ -204,12 +204,14 @@ The concepts are ordered by development requierements for animals and humans
 
 ## cmavo
 
-|IPA |latin|arabic|devanagari|cyrillic|function
-|--  |--   |--    |--        |--      |--
-|cu  |cu   |شُ    |          |        |predicate starter
-|ku  |ku   |كُ     |          |        |predicate ending 
-|cuhe|cu'e |      |          |        |tense/modal question
+|IPA |latin|arabic|devanagari|cyrillic|hangul|function
+|--  |--   |--    |--        |--      |--    |--
+|cu  |cu   |شُ    |शू         |шу      |추     |predicate starter
+|ku  |ku   |كُ    |कू         |ку      |쿠     |predicate ending 
 
+
+mi 自
+do 尔
 ## gismu
 
 Let us consider the most basic concepts on an evolutionary and human basis.
@@ -218,8 +220,8 @@ Evolutionarily, senses are required for movement and not the other way around.
 The first sense temperature sensation since all organisms need to keep temperature betweens set levels for the proper funcitonning of the chemical reactions that sustain life.
 A option for logogram for cold is ice, since water below livable temperature freezes and vapor for hot for the anaolgous reason.
 
-氺 is cold by [standard]; lenku(lek, lenk)
-气 is hot by [standard]; glare(gla, glar)
+囦 is cold by [standard]; lenku(lek, lenk)
+泶 is hot by [standard]; glare(gla, glar)
 
 The next sense is related to the organism needs. Water is essencial and purely drinking was the first for of absorbing the needed ingredients to keep the organism fed.
 
