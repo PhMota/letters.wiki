@@ -20,13 +20,13 @@ Lojban is a spoken language using the following phonemes (allophones marked in p
 
 |            |             |bilab         |labdent       |alvl          |pstalv          |palatal     |velar         |uvular            | glottal          |
 |--          |--           |--            |--            |--            |--              |--          |--            |--                |--               |
-|ocl obst    | unv plsv    |p ـپـ प п ㅍ [p]|              |t ـتـ त т ㅌ [t]|                |            |k ـكـ क к ㅋ [k]|                 |                 |
-|ocl cont    | voiced plsv |b ـبـ ब б ㅂ [b]|              |d ـد द д ㄷ [d]|                |            |g ـگـ ग г ㄱ [g]|                  |                 |
+|ocl obst    | unv plsv    |p ـپـ प п ㅍ [p]|              |t ـتـ त т ㅌ [t]|                |            |k ـكـ क к ㅋ [k]|. ـعـ अ . ? [ʔ]|                 |
+|ocl cont    | voiced plsv |b ـبـ ब б ㅂ [b]|              |d ـدـ द д ㄷ [d]|                |            |g ـگـ ग г ㄱ [g]|                  |                 |
 |ocl nasal   | nasal       |m ـمـ म м ㅁ [m]|              |n ـنـ न н ㄴ [n]|                |            |               |                 |                 |
 |sibilant    | unv fric    |              |f ـفـ फ़ ф ㄲ [f]|s ـسـ स с ㅅ [s]|c ـشـ श ш ㅊ [ʃ]|            |x ـخـ ख़ х ㅇ [x]|                 |' ـهـ ह ' ㅇ [h]|
-|sibilant    | voi fric    |              |v  ـو व в ㅃ [v]|z ـز ज़ з ㅈ [z]|j ـجـ ज ж ㅉ [ʒ]|             |               |                 |                 |
-|vibr lat    |tap or flap  |              |               |r ـر र р ㄸ [ɾ]|                |            |               |                 |                 |
-|vocoid cont |lateral      |              |               |l ـلـ ल л ㄹ [l]|               |             |              |                  |                 | 
+|sibilant    | voi fric    |              |v ـۏـ व в ㅃ [v]|z ـزـ ज़ з ㅈ [z]|j ـجـ ज ж ㅉ [ʒ]|             |               |                 |                 |
+|vibr lat    |tap or flap  |              |               |r ـرـ र р ㄸ [ɾ]|                |            |               |                 |                 |
+|vocoid cont |lateral      |              |               |l ـلـ ल л ㄹ [l]|               |i ـيـ इ и   [j]|u ـوـ उ у     [w]|                  |                 | 
 |vocoid cont |vowels       |              |               |              |               |i ــِـ ी и ㅣ [i]|u ــُـ ू у ㅜ [u]|                 |                 |
 |vocoid cont |vowels       |              |               |              |               |e ــٕـ  ॆ e ㅓ [ɛ]|y ــْـ ृ ъ ㅡ [ə]|o ــّـ ो o ㅗ ぉ [ɔ]|         |
 |vocoid cont |vowels       |              |               |              |               |a ــَـ ा a ㅏ [a]|             |         
