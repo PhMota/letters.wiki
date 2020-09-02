@@ -221,8 +221,14 @@ The first sense temperature sensation since all organisms need to keep temperatu
 A option for logogram for cold is ice, since water below livable temperature freezes and vapor for hot for the anaolgous reason.
 
 囦 is cold by [standard]; lenku(lek, lenk)
+
 泶 is hot by [standard]; glare(gla, glar)
 
 The next sense is related to the organism needs. Water is essencial and purely drinking was the first for of absorbing the needed ingredients to keep the organism fed.
 
 水 drinks/imbibes/consume [liquid] from [source]; pinxe(pix, pinx)
+
+Also the sensing of chemicals is important to guide organisms to food or danger.
+
+禾 is odor/scent/smell [from] detected by [sensor]; panci(pan, panc) 
+
