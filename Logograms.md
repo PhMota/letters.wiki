@@ -204,11 +204,21 @@ The concepts are ordered by development requierements for animals and humans
 
 ## cmavo
 
+### 
+
 |IPA |latin|arabic|devanagari|cyrillic|hangul|function
 |--  |--   |--    |--        |--      |--    |--
 |cu  |cu   |شُ    |शू         |шу      |추     |predicate starter
 |ku  |ku   |كُ    |कू         |ку      |쿠     |predicate ending 
 
+### convert selbri into sumti
+
+|IPA |latin|arabic|devanagari|cyrillic|hangul|function
+|--  |--   |--    |--        |--      |--    |--
+|la  |la   |لَ    |ला         |ла      |추     |the one(s) named
+|le  |le   |لٕ    |ले         |ле      |쿠     |the one(s) described as 
+|lo  |lo   |لّ    |लो         |ло      |쿠     |some of those which really are (generic)
+|ku  |ku   |كُ    |कू         |ку      |쿠     |predicate ending 
 
 mi 自
 do 尔
@@ -228,7 +238,10 @@ The next sense is related to the organism needs. Water is essencial and purely d
 
 水 drinks/imbibes/consume [liquid] from [source]; pinxe(pix, pinx)
 
-Also the sensing of chemicals is important to guide organisms to food or danger.
+Also the densing of chemicals is important to guide organisms to food or danger.
 
 禾 is odor/scent/smell [from] detected by [sensor]; panci(pan, panc) 
 
+Knowing the direction of gravity is also paramount.
+
+上 is vertically upwards [from] in [gravity/frame of reference]; gapru(gap gapr)
