@@ -220,6 +220,25 @@ The concepts are ordered by development requierements for animals and humans
 |lo  |lo   |لّ    |लो         |ло      |로     |some of those which really are (generic)
 |ku  |ku   |كُ    |कू         |ку      |쿠     |predicate ending 
 
+### pro-sumti
+
+|IPA |latin|arabic|devanagari|cyrillic|hangul|function
+|--  |--   |--    |--        |--      |--    |--
+|da  |da   |      |दा        |        |다    |logically quantified existential pro-sumti: there exists something 1
+|de  |de   |      |दे         |        |더    |logically quantified existential pro-sumti: there exists something 2
+|di  |di   |      |दी        |        |디    |logically quantified existential pro-sumti: there exists something 3
+|ro  |ro   |      |रो        |        |또    |digit/number: each,all
+|mi  |mi   |    |मी         |        |미     |me/we the speaker(s)/author(s); identified by self-vocative
+|do  |do   |    |दो         |        |도     |you listener(s); identified by vocative
+|miho|mi'o |    |मीहो       |        |미오   |me/we the speaker(s)/author(s) & you the listener(s)
+|miha|mi'a |    |मीहा       |        |미아   |me/we the speaker(s)/author(s) & others unspecified, but not you, the listener
+|maha|ma'a |    |माहा       |        |마아   |me/we the speaker(s)/author(s) & you the listener(s) & others unspecified
+|doho|do'o |    |दोहो       |        |도     |you the listener & others unspecified
+|ko  |ko   |    |को        |        |코     |you (imperative); make it true for you, the listener
+|ta  |ta   ||ता ||타 |that there; nearby demonstrative it; indicated thing/place near listener
+|ti  |ti   ||ती ||티 |this here; immediate demonstrative it; indicated thing/place near speaker.
+|tu  |tu   ||तू ||투 |that yonder; distant demonstrative it; indicated thing far from speaker and listener
+
 mi 自
 do 尔
 ## gismu
