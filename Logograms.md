@@ -274,3 +274,17 @@ Also the densing of chemicals is important to guide organisms to food or danger.
 Knowing the direction of gravity is also paramount.
 
 上 is vertically upwards [from] in [gravity/frame of reference]; gapru(gap gapr)
+
+## Sentences
+
+jinvi: thinks/opines  [opinion] (du'u) is true [about subject/issue] [on grounds]
+banli: is great/grand [in property (ka)] [by standard]
+sarcu: (abstract) is necessary/required [for continuing state/process] [under conditions]
+javni: is a rule prescribing/mandating/requiring [(event/state)] [within system/community]
+
+|le banli se jinvi cu se sarcu le banli xe jinvi
+|--
+|lɛ banli sɛ ʒinvi ʃu sɛ saɾʃu lɛ banli xɛ ʒinvi
+|러 반리 서 찐삐 추 서 삮추 러 반리 허 찐삐
+|ले बानली से जीनवी शू से सारशू ले बनली ख़े जीनवी
+|لٍ بَنلِ سٍ جِنڢِ شُ سٍ سَرشُ لٍ بَنلِ خٍ جِنڢِ
