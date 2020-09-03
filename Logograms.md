@@ -236,11 +236,21 @@ The concepts are ordered by development requierements for animals and humans
 |doho|do'o |    |दोहो       |        |도     |you the listener & others unspecified
 |ko  |ko   |    |को        |        |코     |you (imperative); make it true for you, the listener
 |ta  |ta   ||ता ||타 |that there; nearby demonstrative it; indicated thing/place near listener
-|ti  |ti   ||ती ||티 |this here; immediate demonstrative it; indicated thing/place near speaker.
+|ti  |ti   ||ती ||티 |this here; immediate demonstrative it; indicated thing/place near speaker
 |tu  |tu   ||तू ||투 |that yonder; distant demonstrative it; indicated thing far from speaker and listener
 
 mi 自
 do 尔
+
+### sumti converter
+
+|IPA |latin|arabic|devanagari|cyrillic|hangul|function
+|--  |--   |--    |--        |--      |--    |--
+|se  |se   |      |से        |        |서    |2nd conversion
+|te  |te   |      |ते         |        |터    |3rd conversion
+|ve  |ve   |      |वे        |        |뻐    |4th conversion
+|xe  |xe   |      |ख़े        |        |허    |5th conversion
+
 ## gismu
 
 Let us consider the most basic concepts on an evolutionary and human basis.
