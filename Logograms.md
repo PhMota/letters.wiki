@@ -215,9 +215,9 @@ The concepts are ordered by development requierements for animals and humans
 
 |IPA |latin|arabic|devanagari|cyrillic|hangul|function
 |--  |--   |--    |--        |--      |--    |--
-|la  |la   |لَ    |ला         |ла      |추     |the one(s) named
-|le  |le   |لٕ    |ले         |ле      |쿠     |the one(s) described as 
-|lo  |lo   |لّ    |लो         |ло      |쿠     |some of those which really are (generic)
+|la  |la   |لَ    |ला         |ла      |라     |the one(s) named
+|le  |le   |لٕ    |ले         |ле      |러     |the one(s) described as 
+|lo  |lo   |لّ    |लो         |ло      |로     |some of those which really are (generic)
 |ku  |ku   |كُ    |कू         |ку      |쿠     |predicate ending 
 
 mi 自
