@@ -65,5 +65,7 @@ Finally, using the place of articulation as the most complex shape of the conson
 | open  a  |   |     |   |    |     |    |    | २ | २  |   |    |   | 
 
 strengths: नामाढा१पॆ्नऻना
+
 mão: प्꣣२्७ॆ्
-Rio de Janeiro: तॅ७ढॆपातो७तो२पा्१रा७ॆ
+
+Rio de Janeiro: तॅ७ढॆ पातो७ तो२पा्१ःरा७ॆ
