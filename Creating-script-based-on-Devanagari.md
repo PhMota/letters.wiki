@@ -43,17 +43,27 @@ Another drawback is that the semivowels do not resemble the corresponding vowels
 
 Finally, using the place of articulation as the most complex shape of the consonant resulted in very similar shapes being concatenated as in "strengths" were s, t, r, th are all alveolars. So we decided to use the manner of articulation as the base of the letter and the place of articulation as a diacritic.
 
-|   | B ꣣ | LD  | DA | A | PA | R | P | V | U | Ph | G |
-|---|---|---|
-| plosive प | प꣣ प  | प꣢
-| unvoiced म | म꣣ | म꣢
-| nasal प़ | प़꣣
-| trill ल | ल꣣
-| tap र |
-| fric त | त꣣ | त |
-| unvoiced न | न꣣ | न |
-| lateral ह |
-| lateral ड |
-| approx ट |
-| closed ८ |
-| open १ |
+|          |   | B | LD | DA | A  | PA | R  | P | V  | U | Ph | G |
+|--:       |:-:|:-:|:-: |:-: |:-: |:-: |:-: |:-:|:-: |:-:|:-: |:-:|
+|          |   | ꣣ | ꣢  | DA | ऻ | PA | ी |   | ॆ  | U | Ph | G |
+| plosive  | प | प꣣  | प꣢  |    | पा  |    | पी | प  | पॆ | पॅ  |    |   |
+| unvoiced | म | म꣣  | म꣢  |    | मा  |    | मी | म  | मॆ | मॅ |    | मि |
+| nasal    | प् | प़꣣  | प़꣣  |    | प़ा  |    | प़ी  | प़ | प़ॆ  | प़ॅ |    |   |
+| trill    | ल | ल꣣  | ल꣣ |    | ला  |    | ली |   |    | लॅ |    |   |
+| tap      | र | र   | र  |    | रा  |    | री  |   |    |   |     |   |
+| fric     | त | त꣣   | त | तऻ  | ता  | तो  | ती | त | तॆ  | तॅ | तॎ  | ति |
+| unvoiced | न | न꣣   | न | नऻ  | ना  | नो  | नी  | न | नॆ  | नॅ | नॎ  | नि |
+| lateral  | ह |     | ह |    | हा  |    | ही  | ह  | हॆ  |   |    |   |
+| lateral  | ड |     | ड |    | डा  |    | डी | ड  | डॆ  |   |    |   |
+| approx   | ढ |     | ढ |    | ढा   |   | ढ  | ढ  | ढॆ  |   |    |   |
+| closed i |   |     |   |    |     |    |    | ७ | ७ॆु  |   |    |   |
+| round i  |   |     |   |    |     |    |    | ७ु | ७ॆ  |   |    |   |
+| midcls e |   |     |   |    |     |    |    | १ | १ॆ  |   |    |   |
+| round e  |   |     |   |    |     |    |    | १ | १ॆ  |   |    |   |
+| midopn E |   |     |   |    |     |    |    | ५ | ५ॆ  |   |    |   |
+| round E  |   |     |   |    |     |    |    | ५ | ५ॆ  |   |    |   |
+| open  a  |   |     |   |    |     |    |    | २ | २  |   |    |   | 
+
+strengths: नामाढा१पॆ्नऻना
+mão: प्꣣२्७ॆ्
+Rio de Janeiro: तॅ७ढॆपातो७तो२पा्१रा७ॆ
