@@ -97,6 +97,10 @@ The alveolars are very common and our previous choice to represent them with a s
 
 strengths: नॅमॅढॅ१प़ॎनऺनॅ
 
+scraunched: नॅमॎढॅ५ॎपॅ्मॅनेपॅ
+
 mão: प्꣣२्७ॎ्
 
 Rio de Janeiro: ति७ः७ॎ पॅते७ ते२पॅ्१ःरॅ७ॎ
+
+New York: पॅ्ढ७ॎ ढ५ॎढॅमॎ
