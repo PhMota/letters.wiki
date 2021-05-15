@@ -69,3 +69,34 @@ strengths: नामाढा१पॆ्नऻना
 mão: प्꣣२्७ॆ्
 
 Rio de Janeiro: तॅ७ढॆ पातो७ तो२पा्१ःरा७ॆ
+
+### 3. Simplifications
+
+The alveolars are very common and our previous choice to represent them with a short a has cluttered the script. We propose a further modification to simplify the alveolar glyphs using just diacritics. Then reasoning to keep the palatals as the most simple forms is based on the vowels. It is meant to keep consistency with a simple vowel shape, however we have created the oddity of having velar vowels as modified front vowels which also overloads the script.
+
+|          |   | B | LD | DA | A  | PA | R  | P | V  | U | Ph | G |
+|--:       |:-:|:-:|:-: |:-: |:-: |:-: |:-: |:-:|:-: |:-:|:-: |:-:|
+|          |   | ꣣ | ꣤  | DA | ॅ | े | ी |   | ॎ  | ि | ꣡ | ꣠ |
+| plosive  | प | प꣣  | प꣤  |    | पॅ  |    | पी | प  | पॎ | पि  |    |   |
+| unvoiced | म | म꣣  | म꣤  |    | मॅ  |    | मी | म  | मॎ | मि |    | म꣠ |
+| nasal    | प् | प़꣣  | प़꣤  |    | प़ॅ  |    | प़ी  | प़ | प़ॎ  | प़ि |    |   |
+| trill    | ल | ल꣣  | ल꣤ |    | लॅ  |    | ली |   |    | लि |    |   |
+| tap      | र | र   | र꣤  |    | रॅ  |    | री  |   |    |   |     |   |
+| fric     | त | त꣣   | त꣤ | तऺ  | तॅ  | ते  | ती | त | तॎ  | ति | त꣡  | त꣠ |
+| unvoiced | न | न꣣   | न꣤ | नऺ  | नॅ  | ने  | नी  | न | नॎ  | नि | न꣡  | न꣠ |
+| lateral  | ह |     | ह꣤ |    | हॅ  |    | ही  | ह  | हॎ  |   |    |   |
+| lateral  | ड |     | ड꣤ |    | डॅ  |    | डी | ड  | डॎ  |   |    |   |
+| approx   | ढ |     | ढ꣤ |    | ढॅ   |   | ढ  | ढ  | ढॎ  |   |    |   |
+| closed i |   |     |   |    |     |    |    | ७ | ७ॎ  |   |    |   |
+| round i  |   |     |   |    |     |    |    | ७ु | ७ॎ  |   |    |   |
+| midcls e |   |     |   |    |     |    |    | १ | १ॎ  |   |    |   |
+| round e  |   |     |   |    |     |    |    | १ | १ॎ  |   |    |   |
+| midopn E |   |     |   |    |     |    |    | ५ | ५ॎ  |   |    |   |
+| round E  |   |     |   |    |     |    |    | ५ | ५ॎ  |   |    |   |
+| open  a  |   |     |   |    |     |    |    | २ | २ॎ  |   |    |   | 
+
+strengths: नॅमॅढॅ१प़ॎनऺनॅ
+
+mão: प्꣣२्७ॎ्
+
+Rio de Janeiro: ति७ः७ॎ पॅते७ ते२पॅ्१ःरॅ७ॎ
